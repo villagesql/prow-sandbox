@@ -1,6 +1,8 @@
 approvers:
   - '@villagesql/villagesql-server-reviewers'
+  
 reviewers:
   - '@villagesql/villagesql-approvers'
+
 labels:
   - area/server

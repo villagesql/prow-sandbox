@@ -2,4 +2,4 @@ cla:
   signatures: villagesql/villagesql-cla:cla/signatures-sandbox.json@main
   document: https://github.com/villagesql/villagesql-cla/blob/main/cla/CLA.md
   ignore: ['dependabot[bot]']
-   domains: [percona.com]
+    domains: [percona.com]
